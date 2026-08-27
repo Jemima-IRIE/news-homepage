@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Frontend Mentor | News homepage</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+</head>
+<body>
+    <header class="barre-de-navigation">
+        <nav class="menu">
+            <div class="logo-site">
+                <img src="./assets/images/logo.svg" alt="logo">
+            </div>
+            <ul class="liste-menu">
+                <li class="element-menu"><a href="#">Home</a></li>
+                <li class="element-menu"><a href="#">New</a></li>
+                <li class="element-menu"><a href="#">Popular</a></li>
+                <li class="element-menu"><a href="#">Trending</a></li>
+                <li class="element-menu"><a href="#">Categories</a></li>
+            </ul>
+            <button class="bouton-menu-burger">
+                <img class="ouvrir" src="assets/images/icon-menu.svg" alt="fermer-le-menu">
+            </button>
+        </nav>
+    </header>
+    <main>
+        <div class="conteneur-haut">
+            <section class="section-gauche">
+                <div class="zone-image">
+                    <img class="image-principale-web" src="assets/images/image-web-3-desktop.jpg" alt="web 3.0">
+                    <img class="image-principale-mobile" src="assets/images/image-web-3-mobile.jpg" alt="web 3.0">
+                    </picture>
+                </div>
+                <div class="zone-texte">
+                    <div class="zone-titre-principal">
+                        <h1>The Bright Future of Web 3.0?</h1>
+                    </div>
+                    <div class="zone-contenu-principal">
+                        <div class="article-principal-texte">
+                            <p>
+                                We dive into the next evolution of the web that claims to put the power of the platforms
+                                back into the hands of the people.
+                                But is it really fulfilling its promise?
+                            </p>
+                        </div>
+                        <div class="bouton">
+                            <button class="lire-plus">READ MORE</button>
+                        </div>
+                    </div>
+            </section>
+            <section class="section-droite">
+                <aside class="zone-nouveautes">
+                    <h2 class="gros-titre-nouveaute">New</h2>
+                    <div class="liste-nouveautes">
+                        <article class="nouveaute">
+                            <h3 class="titre-nouveaute">Hydrogen VS Electric Cars</h3>
+                            <p class="contenu-nouveaute">Will hydrogen-fueled cars ever catch up to EVs?</p>
+                        </article>
+                        <hr class="trait-de-separation">
+                        <article class="nouveaute">
+                            <div class="titre-nouveaute">
+                                <h3>The Downsides of AI Artistry</h3>
+                            </div>
+                            <div class="contenu-nouveaute">
+                                <p>What are the possible adverse effects of on-demand AI image generation?</p>
+                            </div>
+                        </article>
+                        <hr class="trait-de-separation">
+                        <article class="nouveaute">
+                            <div class="titre-nouveaute">
+                                <h3>Is VC Funding Drying Up?</h3>
+                            </div>
+                            <div class="contenu-nouveaute">
+                                <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+                            </div>
+                        </article>
+                    </div>
+                </aside>
+            </section>
+        </div>
+        <section class="conteneur-bas">
+            <div class="article-secondaire-1">
+                <div class="image">
+                    <img class="image-article-secondaire" src="assets/images/image-retro-pcs.jpg" alt="retro-pcs">
+                </div>
+                <div class="texte">
+                    <div class="numero-1">
+                        <span class="numero">01</span>
+                    </div>
+                    <div class="titre-secondaire-1">
+                        <h3>Reviving Retro PCs</h3>
+                    </div>
+                    <div class="contenu-secondaire-1">
+                        <p>What happens when old PCs are given modern upgrades?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="article-secondaire-2">
+                <div class="image">
+                    <img class="image-article-secondaire" src="assets/images/image-top-laptops.jpg" alt="top-laptops">
+                </div>
+                <div class="texte">
+                    <div class="numero-2">
+                        <span class="numero">02</span>
+                    </div>
+                    <div class="titre-secondaire-2">
+                        <h3>Top 10 Laptops of 2022</h3>
+                    </div>
+                    <div class="contenu-secondaire-2">
+                        <p>Our best picks for various needs and budgets.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="article-secondaire-3">
+                <div class="image">
+                    <img class="image-article-secondaire" src="assets/images/image-gaming-growth.jpg" alt="">
+                </div>
+                <div class="texte">
+                    <div class="numero-3">
+                        <span class="numero">03</span>
+                    </div>
+                    <div class="titre-secondaire-3">
+                        <h3>The Growth of Gaming</h3>
+                    </div>
+                    <div class="contenu-secondaire-3">
+                        <p>How the pandemic has sparked fresh opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="attribution">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+        Coded by <a href="https://github.com/Jemima-IRIE">Jemima</a>.
+    </footer>
+    <div class="responsive" id="responsive">
+        <div class="responsive-content">
+            <button class="bouton-menu-burger">
+                <img class="fermer" src="assets/images/icon-menu-close.svg" alt="fermer-le-menu">
+            </button>
+        <ul class="liste-menu-burger">
+            <li class="element-menu-burger"><a href="#">Home</a></li>
+            <li class="element-menu-burger"><a href="#">New</a></li>
+            <li class="element-menu-burger"><a href="#">Popular</a></li>
+            <li class="element-menu-burger"><a href="#">Trending</a></li>
+            <li class="element-menu-burger"><a href="#">Categories</a></li>
+        </ul>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
